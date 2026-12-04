@@ -67,4 +67,8 @@ I chose this paper because it is our own work, and I am the second author. Feder
 
 ### Review 8: Privacy-Preserving ML
 
+#### [Deep Learning with Differential Privacy](https://arxiv.org/abs/1607.00133)
+
+I chose this paper because federated learning keeps raw data on each device, but the shared gradients and the final model can still leak private information. Differential privacy gives a formal guarantee against this, and this paper (CCS 2016) is the classic work that makes it practical for deep learning. It introduces DP-SGD, which clips each example's gradient and adds Gaussian noise before every update, and the moments accountant, which tracks the total privacy cost much more tightly so a model can train for many epochs under the same budget. It is the last piece of the theme: even a model trained on personal data and deployed on a phone should reveal very little about any one user.
+
 ### Conclusion
