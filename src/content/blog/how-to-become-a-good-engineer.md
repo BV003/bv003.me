@@ -2,7 +2,6 @@
 title: "How to Become a Good Engineer"
 slug: "how-to-become-a-good-engineer"
 pubDate: 2025-10-1
-pinned: true
 tags: ["Tech"]
 ---
 ### Always Do Useful Things to Achieve Compounding
