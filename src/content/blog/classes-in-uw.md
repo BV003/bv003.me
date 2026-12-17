@@ -13,12 +13,14 @@ I need to submit 8 reviews in total, so I decided to connect them all under one 
 
 #### EE P 500 E: Robot Tutor Project
 
-
-
+Good class. I feel honored to help the kids. The one challenge is that there are things about the robot part I don't know myself.
 
 #### EE P 596 C: Foundations of Deep Learning
 
+We learn some model architectures from scratch, although some of the models may be outdated.
+
 #### EE P 502 A: Analytical Methods for Electrical Engineering
+A math class. I'm learning a lot of math.
 
 #### EE P 535 A: Digital Systems Design With FPGA
 
