@@ -21,7 +21,7 @@ Small-scale software development and frontend work feel increasingly pointless.
 
 I've suddenly become obsessed with infrastructure. I like applying the barbell strategy to engineering work with high certainty.
 
-It's a massive field, so I had AI help me categorize it (see the table at the end).
+It's a massive field, so I had AI help me categorize it.
 
 Personally, I feel infrastructure engineering is deeply technical, and the systems you build need to be genuinely complex. However, I don't want to go deep into hardware—I don't have much foundation there. AI recommends roles like AI Infrastructure Engineer, ML Platform Engineer, DevOps Engineer, Cloud Architect, or AI Operations Engineer.
 
