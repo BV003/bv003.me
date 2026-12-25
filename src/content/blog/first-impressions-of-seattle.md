@@ -75,8 +75,8 @@ tags: ["Life"]
 </figure>
 
 <figure>
-  <img src="/images/first-impressions-of-seattle/9.jpg" alt="森林里的瀑布" />
-  <figcaption>森林里的瀑布</figcaption>
+  <img src="/images/first-impressions-of-seattle/9.jpg" alt="North Bend 徒步路上的瀑布" />
+  <figcaption>North Bend 徒步路上的瀑布</figcaption>
 </figure>
 
 <figure>

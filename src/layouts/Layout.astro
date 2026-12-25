@@ -328,6 +328,14 @@ const image = new URL('/profile.png', Astro.site).href;
         font-weight: 500;
       }
 
+      /* Phones: larger base size so body text is ~16px, and readable small text */
+      @media screen and (max-width: 600px) {
+        html { font-size: 11.5px; }
+        p, li { line-height: 2.2rem; text-align: left; }
+        figcaption { font-size: 1.15rem; }
+        code { font-size: 1.1rem; }
+      }
+
       @media screen and (min-width: 800px) {
         html { font-size: 11px; }
       }

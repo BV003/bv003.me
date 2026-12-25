@@ -225,6 +225,17 @@ import { TAGS } from '../consts';
     .search-input {
       width: 100%;
       max-width: 260px;
+      /* iOS zooms the page when a focused input is under 16px */
+      font-size: 16px;
+    }
+
+    :global(.search-result) {
+      font-size: 1.15rem;
+    }
+
+    :global(.search-result-date),
+    :global(.search-empty) {
+      font-size: 1rem;
     }
 
     .tags-dropdown {
