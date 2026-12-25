@@ -45,3 +45,46 @@ tags: ["Life"]
 
 <!-- ### 歧视
 作为一个亚裔，我在美国会受到歧视吗？这个问题其实我也没有答案。 也许需要强力的亚裔成为总统，世界首富才不会有歧视-->
+
+
+### 补充
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/4.jpg" alt="湖边的房子和远处的山" />
+  <figcaption>湖边的房子和远处的山</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/5.jpg" alt="晚霞里的雷尼尔山" />
+  <figcaption>晚霞里的雷尼尔山</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/6.jpg" alt="傍晚的湖面" />
+  <figcaption>傍晚的湖面</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/7.jpg" alt="渡轮上回望西雅图天际线" />
+  <figcaption>渡轮上回望西雅图天际线</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/8.jpg" alt="黄昏时的跨湖大桥" />
+  <figcaption>黄昏时的跨湖大桥</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/9.jpg" alt="森林里的瀑布" />
+  <figcaption>森林里的瀑布</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/10.jpg" alt="阴天湖面上的鸟" />
+  <figcaption>阴天湖面上的鸟</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/first-impressions-of-seattle/11.jpg" alt="雪中的 Bellevue Square" />
+  <figcaption>雪中的 Bellevue Square</figcaption>
+</figure>
