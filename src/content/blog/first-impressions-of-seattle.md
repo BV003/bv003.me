@@ -50,8 +50,8 @@ tags: ["Life"]
 ### 补充
 
 <figure>
-  <img src="/images/first-impressions-of-seattle/4.jpg" alt="湖边的房子和远处的山" />
-  <figcaption>湖边的房子和远处的山</figcaption>
+  <img src="/images/first-impressions-of-seattle/4.jpg" alt="华盛顿湖" />
+  <figcaption>华盛顿湖</figcaption>
 </figure>
 
 <figure>
