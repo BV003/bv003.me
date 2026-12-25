@@ -60,8 +60,8 @@ tags: ["Life"]
 </figure>
 
 <figure>
-  <img src="/images/first-impressions-of-seattle/6.jpg" alt="傍晚的湖面" />
-  <figcaption>傍晚的湖面</figcaption>
+  <img src="/images/first-impressions-of-seattle/6.jpg" alt="傍晚的华盛顿湖" />
+  <figcaption>傍晚的华盛顿湖</figcaption>
 </figure>
 
 <figure>
@@ -70,8 +70,8 @@ tags: ["Life"]
 </figure>
 
 <figure>
-  <img src="/images/first-impressions-of-seattle/8.jpg" alt="黄昏时的跨湖大桥" />
-  <figcaption>黄昏时的跨湖大桥</figcaption>
+  <img src="/images/first-impressions-of-seattle/8.jpg" alt="黄昏时的 520 大桥" />
+  <figcaption>黄昏时的 520 大桥</figcaption>
 </figure>
 
 <figure>
@@ -80,8 +80,8 @@ tags: ["Life"]
 </figure>
 
 <figure>
-  <img src="/images/first-impressions-of-seattle/10.jpg" alt="阴天湖面上的鸟" />
-  <figcaption>阴天湖面上的鸟</figcaption>
+  <img src="/images/first-impressions-of-seattle/10.jpg" alt="阴天 Meydenbauer Bay 上的鸟" />
+  <figcaption>阴天 Meydenbauer Bay 上的鸟</figcaption>
 </figure>
 
 <figure>
