@@ -13,7 +13,7 @@ import { TAGS } from '../consts';
         <input
           id="search-input"
           type="search"
-          placeholder="Search posts..."
+          placeholder="Search"
           aria-label="Search posts"
           autocomplete="off"
           class="search-input"
@@ -58,16 +58,15 @@ import { TAGS } from '../consts';
 <style>
   .site-header {
     padding: 3rem 1.5rem 2rem;
-    max-width: 720px;
+    max-width: 720px; /* same as the page content, so the edges line up */
     margin: 0 auto;
   }
 
   .site-nav {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
+    align-items: baseline;
+    gap: 1.5rem;
   }
 
   .site-title {
@@ -79,24 +78,28 @@ import { TAGS } from '../consts';
 
   .nav-links {
     display: flex;
+    flex: 1;
     gap: 1.5rem;
-    align-items: center;
+    align-items: baseline;
   }
 
   .search-wrapper {
     position: relative;
+    flex: 1; /* fills the space between the title and the links */
   }
 
   .search-input {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 0.95rem;
-    padding: 0.3rem 0.55rem;
-    border: 1px solid #aaa;
-    border-radius: 4px;
+    padding: 0.2rem 0;
+    border: 0;
+    border-bottom: 1px solid var(--color-border);
+    border-radius: 0;
     outline: none;
-    width: 200px;
+    appearance: none;
+    width: 100%;
     color: #111;
-    background: #fffef8;
+    background: transparent;
   }
 
   .search-input::placeholder {
@@ -106,7 +109,6 @@ import { TAGS } from '../consts';
 
   .search-input:focus {
     border-color: var(--color-accent);
-    box-shadow: 0 0 0 1px var(--color-accent);
   }
 
   .search-results {
@@ -114,7 +116,7 @@ import { TAGS } from '../consts';
     position: absolute;
     top: 100%;
     left: 0;
-    right: 0;
+    width: 270px;
     margin-top: 0.5rem;
     background: var(--color-bg);
     border: 1px solid #aaa;
@@ -219,13 +221,16 @@ import { TAGS } from '../consts';
     }
 
     .nav-links {
+      flex: none;
       flex-wrap: wrap;
       gap: 0.75rem 1rem;
     }
 
+    .search-wrapper {
+      flex: 0 0 140px;
+    }
+
     .search-input {
-      width: 100%;
-      max-width: 140px;
       /* iOS zooms the page when a focused input is under 16px */
       font-size: 16px;
     }
