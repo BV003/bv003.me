@@ -21,6 +21,6 @@ export const PHOTOS: Photo[] = [
   { src: '/images/first-impressions-of-seattle/3.jpg', place: 'Seattle', date: '2026-09', caption: '太空针塔' },
   { src: '/images/first-impressions-of-seattle/2.jpg', place: 'Seattle', date: '2026-09', caption: 'UW 的喷泉和远处的雪山' },
   { src: '/images/first-impressions-of-seattle/1.jpg', place: 'Seattle', date: '2026-09', caption: 'Welcome to Seattle' },
-  { src: '/images/shanghai/century-park.jpg', place: 'Shanghai', date: '2026-08', caption: '世纪公园湖景' },
-  { src: '/images/shanghai/huangpu-night.jpg', place: 'Shanghai', date: '2026-08', caption: '黄浦江夜景' },
+  { src: '/images/shanghai/century-park.jpg', place: 'Shanghai', date: '2026-06', caption: '世纪公园湖景' },
+  { src: '/images/shanghai/huangpu-night.jpg', place: 'Shanghai', date: '2026-06', caption: '黄浦江夜景' },
 ];
