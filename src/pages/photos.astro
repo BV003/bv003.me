@@ -70,6 +70,7 @@ const photos = await Promise.all(
 
   .grid a {
     position: relative;
+    -webkit-tap-highlight-color: transparent;
     overflow: hidden;
     border-radius: 3px;
     flex: var(--ratio) 0 calc(var(--ratio) * var(--row));
@@ -82,6 +83,11 @@ const photos = await Promise.all(
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+
+  /* No focus ring: the overlay below already marks the focused photo */
+  .grid a:focus-visible {
+    outline: none;
   }
 
   .overlay {
@@ -124,6 +130,7 @@ const photos = await Promise.all(
   dialog {
     margin: auto;
     border: 0;
+    outline: none;
     background: transparent;
     max-width: 100vw;
     max-height: 100vh;
