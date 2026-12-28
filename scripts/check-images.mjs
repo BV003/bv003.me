@@ -4,7 +4,7 @@
 //   warning -> image in another post's folder, unused image, or oversized file
 import fs from 'node:fs';
 import path from 'node:path';
-import { POSTS_DIR, IMAGES_DIR, IMAGE_EXT_RE, MAX_BYTES } from './images-config.mjs';
+import { POSTS_DIR, PHOTOS_FILE, IMAGES_DIR, IMAGE_EXT_RE, MAX_BYTES } from './images-config.mjs';
 
 const errors = [];
 const warnings = [];
@@ -28,12 +28,19 @@ for (const rel of posts) {
   }
 }
 
+// Photos page: may reuse images from any post's folder
+for (const [, src] of fs.readFileSync(PHOTOS_FILE, 'utf8').matchAll(/['"](\/images\/[^'"]+)['"]/g)) {
+  const local = path.normalize(path.join('public', src));
+  referenced.add(local);
+  if (!fs.existsSync(local)) errors.push(`${PHOTOS_FILE}: missing image ${src}`);
+}
+
 const images = fs
   .readdirSync(IMAGES_DIR, { recursive: true })
   .map((f) => path.join(IMAGES_DIR, f))
   .filter((f) => IMAGE_EXT_RE.test(f));
 for (const img of images) {
-  if (!referenced.has(path.normalize(img))) warnings.push(`${img}: not used by any post`);
+  if (!referenced.has(path.normalize(img))) warnings.push(`${img}: not used by any post or the photos page`);
   const size = fs.statSync(img).size;
   if (size > MAX_BYTES) {
     warnings.push(`${img}: ${(size / 1024).toFixed(0)}KB, run \`npm run images\` to compress`);
