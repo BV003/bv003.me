@@ -11,7 +11,7 @@ export interface Photo {
 // Run `npm run images` after adding files, to compress them and strip GPS data.
 export const PHOTOS: Photo[] = [
   { src: '/images/washington-dc/capitol.jpg', place: 'Washington, DC', date: '2026-12', caption: '国会大厦' },
-  { src: '/images/washington-dc/capitol-rotunda.jpg', place: 'Washington, DC', date: '2026-12', caption: '《华盛顿的神化》' },
+  { src: '/images/washington-dc/capitol-rotunda.jpg', place: 'Washington, DC', date: '2026-12', caption: 'Rotunda' },
   { src: '/images/baltimore/aquarium-jellyfish.jpg', place: 'Baltimore', date: '2026-12', caption: '水母' },
   { src: '/images/first-impressions-of-seattle/11.jpg', place: 'Bellevue', date: '2026-12', caption: '雪中的 Bellevue Square' },
   { src: '/images/first-impressions-of-seattle/10.jpg', place: 'Bellevue', date: '2026-12', caption: '阴天 Meydenbauer Bay 上的鸟' },
