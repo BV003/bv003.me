@@ -10,6 +10,7 @@ export interface Photo {
 // Shown in this order, so add new photos at the top.
 // Run `npm run images` after adding files, to compress them and strip GPS data.
 export const PHOTOS: Photo[] = [
+  { src: '/images/philadelphia/rocky.jpg', place: 'Philadelphia', date: '2027-01', caption: 'Rocky' },
   { src: '/images/washington-dc/capitol.jpg', place: 'Washington, DC', date: '2026-12', caption: '国会大厦' },
   { src: '/images/washington-dc/capitol-rotunda.jpg', place: 'Washington, DC', date: '2026-12', caption: 'Rotunda' },
   { src: '/images/baltimore/aquarium-jellyfish.jpg', place: 'Baltimore', date: '2026-12', caption: '水母' },
